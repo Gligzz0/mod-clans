@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "clans",
+  "version": "1.0.0",
+  "name": "Clans Cobbleverse",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.clans.ClansMod"],
+    "client": ["com.clans.ClansClient"]
+  },
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
